@@ -13,19 +13,18 @@ everything associated with it deleted.
 
 ---
 
-## 1. Delete the data stored on your device
+## 1. Delete the account in the App
 
-Your expense records, categories, accounts and settings live **only on your
-device** — they are never uploaded. To remove them:
+1. Open Taler Dream → **Settings** → **Delete account**.
+2. Read what will be deleted. To erase the records on this phone too, turn on **"Erase the data on this device too"**.
+3. Tap **"Delete account permanently"**. If the App asks you to sign in once more, do so: the sign-in service requires
+   it.
 
-- delete individual records inside the app, or
-- uninstall Taler Dream, which deletes the app's entire local database.
-
-This cannot be undone and we cannot recover it for you.
+An internet connection is needed. Without one nothing is deleted, and the App asks you to try later.
 
 ---
 
-## 2. Delete the account you created in the app
+## 2. Delete the account without the App
 
 Send an e-mail to **victor1989lysak@gmail.com**:
 
@@ -36,13 +35,25 @@ We confirm the request and delete the account within **30 days**.
 
 ---
 
+## 3. Delete the data stored on your device
+
+In the current version your expense records, categories, accounts and settings are stored **on your device** and are not
+uploaded to us. To remove them, delete individual records in the App, or uninstall Taler Dream, which deletes its entire
+local database. We cannot recover it for you. Files you exported and your phone's own Google or iCloud backup are yours to
+delete.
+
+---
+
 ## What is deleted
 
 | Data | What happens |
 | --- | --- |
-| Your account (e-mail address, authentication record in Firebase Authentication) | **Deleted** within 30 days of the request |
-| Your expense records, categories, accounts, settings | Stored on your device only; removed when you delete them or uninstall the app |
+| Your account (e-mail address, name, authentication record in Firebase Authentication) | **Deleted** at once in the App, or within 30 days of an e-mail request |
+| Your expense records, categories, accounts, settings | Stored on your device; removed when you delete them, choose to erase them with the account, or uninstall the App |
 | Analytics and crash reports (Firebase) | Not linked to your account; automatically deleted by Google after their retention period (up to 14 months for analytics, 90 days for crash reports) |
+
+A purchase made in Google Play or the App Store belongs to your store account: deleting the Taler Dream account does not
+cancel a subscription; cancel it in the store.
 
 Nothing is kept after deletion except what the law requires us to keep.
 
