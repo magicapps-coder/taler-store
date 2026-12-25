@@ -5,13 +5,14 @@ permalink: /terms
 
 # Terms of Use — Taler Dream
 
-**Last updated: November 22, 2026**
+**Last updated: December 25, 2026**
 
 ---
 
 ## 1. Acceptance
 
-By installing or using Taler Dream ("the App", package `com.magic.apps.taler`) you agree to these Terms. If you do
+By installing or using Taler Dream ("the App", package `com.magic.apps.taler.dream` on Android,
+`com.magic.apps.taler.dream.digicode` on iOS) you agree to these Terms. If you do
 not agree with them, do not use the App.
 
 ---
@@ -28,9 +29,9 @@ suitable for trading, accounting or tax purposes.
 
 ## 3. Your data is your responsibility
 
-Your records are stored on your device only. The App has no cloud backup. You are responsible for backing up your
-device if these records matter to you. Uninstalling the App, resetting the device, or losing it deletes the data,
-and we cannot recover it.
+In the current version your records are stored on your device, and we keep no copy of them. You are responsible for
+backing them up: the App can save a full backup to a file and restore it on another phone. Uninstalling the App,
+resetting the device, or losing it deletes the data, and we cannot recover it.
 
 ---
 
@@ -44,8 +45,8 @@ the law that applies to you.
 
 ## 5. Price
 
-The App is free to use. Every feature is available to every user. A future version may offer an optional purchase
-that removes advertising; it will never remove a feature that an earlier version gave away for free.
+The App is free to use. A future version may show advertising and offer an optional subscription that removes it and adds
+extras, such as more category icons. It will not take away a feature that an earlier version gave away for free.
 
 ---
 
