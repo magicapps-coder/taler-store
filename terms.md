@@ -11,9 +11,7 @@ permalink: /terms
 
 ## 1. Acceptance
 
-By installing or using Taler Dream ("the App", package `com.magic.apps.taler.dream` on Android,
-`com.magic.apps.taler.dream.digicode` on iOS) you agree to these Terms. If you do
-not agree with them, do not use the App.
+By installing or using Taler Dream ("the App") you agree to these Terms. If you do not agree with them, do not use the App.
 
 ---
 
