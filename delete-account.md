@@ -5,7 +5,7 @@ permalink: /delete-account
 
 # Delete your Taler Dream account and data
 
-**App:** Taler Dream (`com.magic.apps.taler.dream`)
+**App:** Taler Dream
 **Developer:** Magic Apps (Viktor Lysak)
 
 Taler Dream works without an account. If you created one, you can have it and
