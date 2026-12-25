@@ -1,0 +1,10 @@
+---
+---
+
+@import "jekyll-theme-minimal";
+
+/* No link to the repository on pages written for users. */
+header .view,
+footer p:first-child:not(:last-child) {
+  display: none;
+}
