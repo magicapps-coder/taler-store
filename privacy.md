@@ -11,9 +11,7 @@ permalink: /privacy
 
 ## 1. Overview
 
-Taler Dream ("the App", package `com.magic.apps.taler.dream` on Android,
-`com.magic.apps.taler.dream.digicode` on iOS) is a personal expense and income tracker for Android and
-iOS. This Privacy Policy explains what data the App processes, what leaves your device and why.
+Taler Dream ("the App") is a personal expense and income tracker for Android and iOS. This Privacy Policy explains what data the App processes, what leaves your device and why.
 
 The App is developed and maintained by an independent developer ("we").
 
