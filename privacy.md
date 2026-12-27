@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Privacy Policy — Taler Dream
 
-**Last updated: December 25, 2026**
+**Last updated: December 27, 2026**
 
 ---
 
@@ -16,25 +16,27 @@ Taler Dream ("the App") is a personal expense and income tracker for Android and
 The App is developed and maintained by an independent developer ("we").
 
 **Short version:** your financial records — amounts, categories, accounts, notes and dates — are stored in a database
-on your device, and the current version of the App does not send them to us. The App sends only usage statistics and
-crash reports (Firebase), sign-in data if you choose to sign in with Google, and requests for public currency exchange
-rates and for update notices.
+on your device. Without an account they are not sent to us. If you choose to sign in with Google, the App keeps a copy of
+them on our server, so that you do not lose them and see them on your other devices. The App also sends usage statistics
+and crash reports (Firebase), and requests for public currency exchange rates and for update notices.
 
 ---
 
 ## 2. Data stored on your device
 
-| Data | Why | Sent to us? |
+| Data | Why | Sent to us if you sign in? |
 |---|---|---|
-| Transactions: amount, currency, type, date, note, tags, refunds and split parts | The core function of the App | **No** |
-| Accounts, categories, budgets, goals, debts (with the names you type), recurring payments, shopping lists | Organising your records | **No** |
-| App settings and reminders | Remembering your preferences | **No** |
+| Transactions: amount, currency, type, date, note, tags, refunds and split parts | The core function of the App | **Yes** (section 3) |
+| Accounts, categories, budgets, goals, debts (with the names you type), recurring payments, shopping lists and wishes | Organising your records | **Yes** (section 3) |
+| App settings | Remembering your preferences | **Yes** (section 3) |
+| Receipt photos and other pictures you attach | Part of a record | **No** |
+| Daily reminder and notification settings | Reminding you | **No** |
 | App lock code, if you set one | Opening the App. Only a salted hash is kept, never the code itself | **No** |
 | Cached currency exchange rates | Converting amounts into your main currency offline | **No** |
 
 This data lives in a local database and in the preferences store of your device. Uninstalling the App deletes it.
 
-**Copies of your data that can leave the device — made by you or by your phone, never sent to us:**
+**Copies of your data that can leave the device — made by you or by your phone, not sent to us:**
 
 - **Backup file and CSV export.** When you ask for it, the App makes a file with your records and hands it to the place
   you choose, for example a folder, a cloud drive or a messenger. The file is not encrypted: anyone who has it can read
@@ -56,8 +58,32 @@ The App works fully without an account. If you choose to sign in with **Google**
 **Google Firebase Authentication**, which processes your Google account identifier, e-mail address, name and profile
 picture address.
 
-In the current version signing in does **not** upload your financial records. You can sign out at any time, and you can
-delete the account in the App: Settings → Delete account. See [Delete your account and data](delete-account).
+**Without an account** nothing described in this section is sent.
+
+**When you are signed in,** versions of the App released from December 27, 2026 keep a copy of the following on our
+server, and update it as you use the App:
+
+- transactions with their amounts, currencies, dates, notes, tags, refunds and split parts;
+- accounts and balances, categories, budgets, goals, recurring payments, shopping lists and wishes;
+- debts, with the names you type for the people concerned. Please enter only what you need;
+- App settings, your name and your e-mail address;
+- whether you have the paid version, and until when.
+
+*Why.* To restore your records on a new phone, to show them on all your devices, and to remember the paid version. We do
+not use this copy for advertising or analytics, and we do not sell it.
+
+*Where.* On servers of **Cloudflare, Inc.**, which stores the data on our behalf (Cloudflare Workers and D1). The data may
+be processed outside your country. It is encrypted in transit and on Cloudflare's disks. It is not end-to-end encrypted:
+technically we could read it, and do so only to operate the service or to answer a request of yours.
+
+*Which records.* Everything recorded on the phone, including what you recorded before signing in. If you sign in with
+another account on the same phone, the records on that phone are copied to that account as well.
+
+*How long.* Until you delete the account. A record you delete in the App is marked as deleted in the copy, so that your
+other devices delete it too, and is erased together with the account.
+
+*How to stop.* Sign out: nothing more is sent, and the copy stays for your next sign-in. To erase the copy, delete the
+account in the App: Settings → Delete account. See [Delete your account and data](delete-account).
 
 ---
 
@@ -86,9 +112,10 @@ Google processes this data as described in the [Google Privacy Policy](https://p
 | Remote configuration (update notices) | Firebase Remote Config, Google LLC | Standard app and device identifiers |
 | Analytics and crash reports | Firebase, Google LLC | See section 4 |
 | Authentication, if you sign in | Firebase Authentication, Google LLC | See section 3 |
+| Copy of your records, if you sign in | Our server, hosted by Cloudflare, Inc. | See section 3 |
 
-The App works offline. If there is no network, every function except signing in and refreshing exchange rates keeps
-working on cached data.
+The App works offline. If there is no network, every function except signing in, updating the copy on
+our server and refreshing exchange rates keeps working on cached data.
 
 ---
 
@@ -112,7 +139,7 @@ continues only if you agree. Notifications and SMS are turned on separately.
   discarded. The text of any other message is held on your phone until you next open the App, and deleted once it has
   been processed. What remains is a draft: the amount, the currency, the date and the name of the shop and of the sender.
 - *Where it goes.* The messages and the drafts stay on your phone. We do not receive them, and we do not share or sell
-  them or use them for advertising. A draft you record becomes an ordinary transaction. If you use Android's own device
+  them or use them for advertising. A draft you record becomes an ordinary transaction (see section 3). If you use Android's own device
   backup, the App's data, drafts included, may be part of the backup in your Google account.
 - *How long.* A draft stays until you turn the feature off. Drafts you recorded or skipped are deleted about 60 days
   later.
@@ -128,8 +155,7 @@ full-screen ads through Google AdMob and offer an optional subscription that rem
 will be updated before the feature is released, and the App will ask for the consent that the law of your region requires
 (including the App Tracking Transparency prompt on iOS).
 
-- The current version does not upload your transactions, categories, accounts, notes or balances. If a future version
-  offers to keep a copy of them on our server, this policy will be updated before that version is released.
+- We do not upload your transactions, categories, accounts, notes or balances unless you sign in (section 3).
 - We do not sell or rent your data.
 - We do not ask for access to your contacts, call log, photos or location. We do not ask for access to SMS except for
   the optional feature described in section 6.
@@ -146,16 +172,16 @@ children.
 
 ## 9. Your rights
 
-Your financial records are on your device, so you control them directly: you can edit or delete any record in the App.
+Your financial records are on your device, and in the copy on our server if you signed in. You control them directly: you can edit or delete any record in the App.
 A deleted transaction can be restored for 30 days; "Recently deleted" is where it waits. Uninstalling the App removes
-all records from the device, but not the files you exported or your phone's own backup.
+all records from the device, but not the files you exported, your phone's own backup or the copy on our server.
 
-For data held by Firebase (an account you created, analytics and crash reports), you may ask us to delete it by
+For the copy on our server and data held by Firebase (an account you created, analytics and crash reports), you may ask us to delete it by
 writing to the address below. Depending on where you live, you may also have the right to access, correct, export or
 restrict the processing of that data, and to lodge a complaint with your data protection authority.
 
-To delete your account, use Settings → Delete account in the App, or write to **victor1989lysak@gmail.com** from the
-e-mail address of that account; it is then deleted within 30 days.
+To delete your account and the copy on our server, use Settings → Delete account in the App, or write to **victor1989lysak@gmail.com** from the
+e-mail address of that account; both are then deleted within 30 days.
 
 ---
 

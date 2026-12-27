@@ -31,14 +31,14 @@ Send an e-mail to **victor1989lysak@gmail.com**:
 - from the e-mail address of the account you want deleted,
 - with the subject **"Delete my Taler Dream account"**.
 
-We confirm the request and delete the account within **30 days**.
+We confirm the request and delete the account, with the copy of your records on our server, within **30 days**.
 
 ---
 
 ## 3. Delete the data stored on your device
 
-In the current version your expense records, categories, accounts and settings are stored **on your device** and are not
-uploaded to us. To remove them, delete individual records in the App, or uninstall Taler Dream, which deletes its entire
+Your expense records, categories, accounts and settings are stored **on your device**. If you signed in, a copy is also on
+our server; it is erased with the account (sections 1 and 2). To remove the records from the device, delete individual records in the App, or uninstall Taler Dream, which deletes its entire
 local database. We cannot recover it for you. Files you exported and your phone's own Google or iCloud backup are yours to
 delete.
 
@@ -49,7 +49,8 @@ delete.
 | Data | What happens |
 | --- | --- |
 | Your account (e-mail address, name, authentication record in Firebase Authentication) | **Deleted** at once in the App, or within 30 days of an e-mail request |
-| Your expense records, categories, accounts, settings | Stored on your device; removed when you delete them, choose to erase them with the account, or uninstall the App |
+| The copy of your records, settings and paid status on our server, if you signed in | **Deleted** together with the account |
+| Your expense records, categories, accounts, settings on the device | Stored on your device; removed when you delete them, choose to erase them with the account, or uninstall the App |
 | Analytics and crash reports (Firebase) | Not linked to your account; automatically deleted by Google after their retention period (up to 14 months for analytics, 90 days for crash reports) |
 
 A purchase made in Google Play or the App Store belongs to your store account: deleting the Taler Dream account does not
