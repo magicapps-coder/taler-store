@@ -18,7 +18,7 @@ The App is developed and maintained by an independent developer ("we").
 **Short version:** your financial records — amounts, categories, accounts, notes and dates — are stored in a database
 on your device. Without an account they are not sent to us. If you choose to sign in with Google, the App keeps a copy of
 them on our server, so that you do not lose them and see them on your other devices. The App also sends usage statistics
-and crash reports (Firebase), and requests for public currency exchange rates, for update notices and for the list of our other apps.
+and crash reports (Firebase), and requests for public currency exchange rates, for update notices, for the list of our other apps and for ads (Google AdMob). Your records are never used for ads.
 
 ---
 
@@ -111,6 +111,7 @@ Google processes this data as described in the [Google Privacy Policy](https://p
 | Currency exchange rates | `cdn.jsdelivr.net` / `currency-api.pages.dev` (public, free exchange-rate dataset) | The code of the base currency only. No account, no amounts. |
 | Remote configuration (update notices) | Firebase Remote Config, Google LLC | Standard app and device identifiers |
 | List of our other apps and their icons, shown in Settings | GitHub Pages, GitHub, Inc. | Only what any web request carries, such as your IP address. No account, no records. |
+| Ads and the consent form for them | Google AdMob, Google LLC | See section 7 |
 | Analytics and crash reports | Firebase, Google LLC | See section 4 |
 | Authentication, if you sign in | Firebase Authentication, Google LLC | See section 3 |
 | Copy of your records, if you sign in | Our server, hosted by Cloudflare, Inc. | See section 3 |
@@ -151,10 +152,24 @@ continues only if you agree. Notifications and SMS are turned on separately.
 
 ## 7. Advertising, purchases and what we do not do
 
-The current version of the App shows **no advertising** and offers **no purchases**. A future version may show occasional
-full-screen ads through Google AdMob and offer an optional subscription that removes them. If that happens, this policy
-will be updated before the feature is released, and the App will ask for the consent that the law of your region requires
-(including the App Tracking Transparency prompt on iOS).
+**Advertising.** Versions of the App released from December 31, 2026 show ads through **Google AdMob** (Google LLC):
+a labelled ad between the cards of some pages, and an occasional full-screen ad. We request **only non-personalised ads**:
+they are not chosen from your interests or past behaviour.
+
+To deliver, limit, measure and protect ads from fraud, Google receives your IP address (from which an approximate
+location can be derived), the advertising identifier of your device where your settings allow it, device and app
+information, and which ads were shown or tapped. It does **not** receive your amounts, categories, accounts, notes or any
+other content of your records.
+
+- *Your consent.* Where the law requires it (for example in the European Economic Area, the United Kingdom and
+  Switzerland), the App asks before the first ad, and you can change the answer later in Settings. On an iPhone the
+  system also asks whether the App may track you. Declining changes nothing about how the App works.
+- *Your device.* You can delete or reset the advertising identifier in your phone's settings.
+- *More.* [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)
+  and the [Google Privacy Policy](https://policies.google.com/privacy).
+
+**Purchases.** The current version offers **no purchases**. If a paid version is offered later, this policy will be updated
+before that.
 
 - We do not upload your transactions, categories, accounts, notes or balances unless you sign in (section 3).
 - We do not sell or rent your data.
