@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Privacy Policy — Taler Dream
 
-**Last updated: December 27, 2026**
+**Last updated: December 31, 2026**
 
 ---
 
@@ -18,7 +18,7 @@ The App is developed and maintained by an independent developer ("we").
 **Short version:** your financial records — amounts, categories, accounts, notes and dates — are stored in a database
 on your device. Without an account they are not sent to us. If you choose to sign in with Google, the App keeps a copy of
 them on our server, so that you do not lose them and see them on your other devices. The App also sends usage statistics
-and crash reports (Firebase), and requests for public currency exchange rates and for update notices.
+and crash reports (Firebase), and requests for public currency exchange rates, for update notices and for the list of our other apps.
 
 ---
 
@@ -110,6 +110,7 @@ Google processes this data as described in the [Google Privacy Policy](https://p
 |---|---|---|
 | Currency exchange rates | `cdn.jsdelivr.net` / `currency-api.pages.dev` (public, free exchange-rate dataset) | The code of the base currency only. No account, no amounts. |
 | Remote configuration (update notices) | Firebase Remote Config, Google LLC | Standard app and device identifiers |
+| List of our other apps and their icons, shown in Settings | GitHub Pages, GitHub, Inc. | Only what any web request carries, such as your IP address. No account, no records. |
 | Analytics and crash reports | Firebase, Google LLC | See section 4 |
 | Authentication, if you sign in | Firebase Authentication, Google LLC | See section 3 |
 | Copy of your records, if you sign in | Our server, hosted by Cloudflare, Inc. | See section 3 |
