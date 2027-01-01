@@ -5,7 +5,7 @@ permalink: /privacy
 
 # Privacy Policy — Taler Dream
 
-**Last updated: December 31, 2026**
+**Last updated: January 1, 2027**
 
 ---
 
@@ -110,7 +110,8 @@ Google processes this data as described in the [Google Privacy Policy](https://p
 |---|---|---|
 | Currency exchange rates | `cdn.jsdelivr.net` / `currency-api.pages.dev` (public, free exchange-rate dataset) | The code of the base currency only. No account, no amounts. |
 | Remote configuration (update notices) | Firebase Remote Config, Google LLC | Standard app and device identifiers |
-| List of our other apps and their icons, shown in Settings | GitHub Pages, GitHub, Inc. | Only what any web request carries, such as your IP address. No account, no records. |
+| List of our other apps, shown in Settings | Firebase Remote Config, Google LLC, or GitHub Pages, GitHub, Inc. | Firebase: standard app and device identifiers. GitHub: only what any web request carries, such as your IP address. No account, no records. |
+| Icons of our other apps | Google Play, Google LLC, and the App Store, Apple Inc. | Only what any web request carries, such as your IP address. No account, no records. |
 | Ads and the consent form for them | Google AdMob, Google LLC | See section 7 |
 | Analytics and crash reports | Firebase, Google LLC | See section 4 |
 | Authentication, if you sign in | Firebase Authentication, Google LLC | See section 3 |
